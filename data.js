@@ -11,28 +11,31 @@ const PAIRS = [
     field: "Codebreaking, Bletchley Park",
     him: {
       name: "Alan Turing",
-      years: "1912–1954",
+      years: "1912\u20131954",
       role: "Mathematician, Hut 8",
       photo: "https://upload.wikimedia.org/wikipedia/commons/c/ce/Alan_turing_header.jpg",
       credit:
-        "Turing played a central role in developing the British Bombe, building on earlier Polish cryptographic breakthroughs and working alongside Gordon Welchman. He also led Hut 8 in its efforts to decipher German naval Enigma."
+        "Alan Turing reported to Bletchley Park on 4 September 1939, the day after war was declared. Building on earlier Polish work, he designed the Bombe, and he later headed the naval Enigma team in Hut 8. Gordon Welchman added an improvement that made the machine far more effective. In December 1942 Turing went to the United States to advise on the use of Bombes. His Bletchley work stayed secret until the 1970s."
     },
     her: {
       name: "Joan Clarke",
-      years: "1917–1996",
+      years: "1917\u20131996",
       role: "Cryptanalyst, Hut 8",
       photo: "https://upload.wikimedia.org/wikipedia/en/3/35/Joan_Clarke_%28cryptanalyst%29.jpg",
-      lede: "The only woman breaking naval Enigma in Hut 8, paid as a linguist because no pay grade existed for a female cryptanalyst.",
+      lede: "She was the only woman among the Banburists, and her job title said she was a linguist.",
       story: [
-        "Joan Clarke was a Cambridge mathematician with a double first she was never formally awarded, because Cambridge did not grant full degrees to women until 1948. Her supervisor, Gordon Welchman, recruited her to Bletchley Park in 1940.",
-        "Within months she was working alongside Turing in Hut 8 on the German naval Enigma, the cipher protecting the U-boats that were strangling Britain's Atlantic supply lines. She became expert in Banburismus, the statistical technique that cut the Bombe's workload, and was regarded as one of the hut's best practitioners of it.",
-        "The Civil Service had no job title for a woman doing this work, so she was classified and paid as a linguist. She later joked that on the form she wrote \"grade: linguist, languages: none\". Her male colleagues doing the same job earned more.",
-        "She was briefly engaged to Turing in 1941. In 1944 she became deputy head of Hut 8. After the war she continued working in British intelligence and received an MBE for her wartime contributions. Bound by the Official Secrets Act, she said almost nothing about her work for the rest of her life.",
-        "When her story reached a wider audience through The Imitation Game, much of the narrative centred on her relationship with Turing rather than her independent mathematical achievements."
+        "Joan Clarke graduated from Newnham College, Cambridge in 1939 with a double first in mathematics, but Cambridge did not yet give women full degrees. Her former supervisor Gordon Welchman recommended her for Bletchley Park, where she arrived in June 1940. She began with routine clerical work in Hut 8, but was soon promoted to her own table among the naval Enigma team, next to Alan Turing.",
+        "She became skilled at Banburismus, a statistical method that saved much of the Bombes' running time. There were eight male Banburists and she was the only woman. The civil service had no senior rank for a female cryptanalyst, so she was graded as a linguist to raise her pay. She joked that she wrote \"languages: none\" on forms, and similarly qualified men still earned more than her. She became deputy head of Hut 8 in 1944.",
+        "She had been engaged to Turing in the spring of 1941, and the engagement was kept secret from their colleagues. It ended by mutual consent later that year, and they stayed friends. After the war she worked for GCHQ, and the Official Secrets Act kept her wartime work confidential for many years. Even today her story is often overshadowed by her relationship with Turing. Keira Knightley, who played her in The Imitation Game, said the film strayed from the truth and would have been closer if it had been \"The Joan Clarke Story\"."
       ],
       sources: [
-        { label: "Joan Clarke, Mac Tutor", url: "https://mathshistory.st-andrews.ac.uk/Biographies/Clarke_Joan/" },
-        { label: "Bletchley Park Roll of Honour", url: "https://bletchleypark.org.uk/roll-of-honour/" }
+        { label: "mathshistory.st-andrews.ac.uk", url: "https://mathshistory.st-andrews.ac.uk/Biographies/Clarke_Joan/" },
+        { label: "gchq.gov.uk", url: "https://www.gchq.gov.uk/" },
+        { label: "chu.cam.ac.uk", url: "https://www.chu.cam.ac.uk/" },
+        { label: "rte.ie", url: "https://www.rte.ie/" },
+        { label: "bletchleypark.org.uk", url: "https://bletchleypark.org.uk/" },
+        { label: "iwm.org.uk", url: "https://www.iwm.org.uk/" },
+        { label: "bbchistorymagazine.com", url: "https://www.bbchistorymagazine.com/" }
       ]
     }
   },
@@ -41,28 +44,32 @@ const PAIRS = [
     field: "Naval intelligence, Mediterranean",
     him: {
       name: "Admiral Andrew Cunningham",
-      years: "1883–1963",
+      years: "1883\u20131963",
       role: "Commander-in-Chief, Mediterranean Fleet",
       photo: "https://upload.wikimedia.org/wikipedia/commons/f/f2/Andrew_Cunningham_1947.jpg",
       credit:
-        "Cunningham commanded the Royal Navy's victory at Cape Matapan in March 1941, the heaviest Italian naval defeat of the war. It made him a national hero, and he rose to Admiral of the Fleet, First Sea Lord and a viscountcy. Cunningham personally thanked the Bletchley Park codebreakers, but the secrecy surrounding their work prevented their contributions from becoming publicly known for decades."
+        "Admiral Andrew Cunningham commanded the Mediterranean Fleet when it met the Italian navy off Cape Matapan in March 1941. The battle followed his air attack on the Italian fleet at Taranto in 1940, and his ships sank three of Italy's largest cruisers. He became Admiral of the Fleet in January 1943, First Sea Lord that autumn, and a viscount in 1946. The codebreakers behind the victory were thanked privately and publicly forgotten."
     },
     her: {
       name: "Mavis Batey",
-      years: "1921–2013",
+      years: "1921\u20132013",
       role: "Codebreaker, Dilly Knox's research section",
       photo: "img/mavis-batey.png",
-      lede: "At nineteen she broke the Italian naval Enigma message that told the Royal Navy where the enemy fleet would be.",
+      lede: "At nineteen she broke the Italian naval message that sent the Royal Navy into battle off Cape Matapan.",
       story: [
-        "Mavis Lever was a nineteen-year-old German student at University College London when she was recruited to Bletchley Park and placed in the small research section run by the eccentric classicist Dilly Knox. Knox liked to hire young women and trusted them with the hardest problems.",
-        "In March 1941 she broke an Italian naval Enigma message that read, in effect, \"today's the day minus three\". The messages that followed laid out the Italian fleet's plan to attack British convoys to Greece. The intelligence went to Cunningham, who sailed to meet them. At Cape Matapan on 28 and 29 March, the Royal Navy sank three cruisers and two destroyers for the loss of a single aircraft.",
-        "Later that year, working with Margaret Rock, she broke the Enigma used by the Abwehr, German military intelligence. That break let British intelligence read the Abwehr's own traffic and confirm that its captured spies were feeding Germany the false invasion plans of the Double Cross system, which helped keep the German army away from Normandy in June 1944.",
-        "Knox died in 1943. Cunningham's victory stayed in the history books under his name, because the existence of Ultra, the codebreaking source, was secret until 1974. By then Mavis Batey had become a garden historian; she received an MBE in 1987 for that, not for Matapan.",
-        "She described her wartime self as \"just one of the girls\". The men she worked for are the ones with biographies."
+        "Mavis Lever was a German student at University College London when she was sent to Bletchley Park and joined Dilly Knox's team in the Cottage, a group of young women known as Dilly's girls. Her first question from Knox was whether she had a pencil. She worked on the updated Italian naval Enigma and helped to reconstruct the wiring of one of its wheels from a mistake that an Italian operator made in a dummy test message.",
+        "In March 1941 she read a message announcing that 25 March was \"X minus three\" for an Italian operation. The warning reached Admiral Cunningham in Alexandria, who pretended to go for a round of golf before sailing at night. At Cape Matapan on 28\u201329 March, his ships sank three heavy Italian cruisers. GCHQ's historical note says her real achievement was not just reading the message, but realising what it meant and making sure it was acted on.",
+        "Later, working with Margaret Rock, she helped to break the Abwehr Enigma, which let Britain check that Berlin believed the false reports sent by its double agents. These reports helped to mislead Hitler about D-Day. Cunningham did visit Bletchley and took her and a colleague to a local pub, but the victory is remembered under his name. She wrote that she and her colleagues had to \"forcibly forget\" the work for thirty years, and even her own children were told nothing. After the war she became a garden historian, and her MBE in 1987 was for historic gardens, not for Matapan."
       ],
       sources: [
-        { label: "Mavis Batey, UCL", url: "https://www.ucl.ac.uk/about/search-faces-ucl/breaking-bletchley-mavis-batey-student-codebreaker" },
-        { label: "Obituary, The Telegraph (2013)", url: "https://www.telegraph.co.uk/news/obituaries/10446409/Mavis-Batey.html" }
+        { label: "gchq.gov.uk", url: "https://www.gchq.gov.uk/" },
+        { label: "scotsman.com", url: "https://www.scotsman.com/" },
+        { label: "archivesearch.lib.cam.ac.uk", url: "https://archivesearch.lib.cam.ac.uk/" },
+        { label: "spartacus-educational.com", url: "https://spartacus-educational.com/" },
+        { label: "thedailybeast.com", url: "https://www.thedailybeast.com/" },
+        { label: "britannica.com", url: "https://www.britannica.com/" },
+        { label: "naval-review.com", url: "https://www.naval-review.com/" },
+        { label: "rmg.co.uk", url: "https://www.rmg.co.uk/" }
       ]
     }
   },
@@ -70,29 +77,31 @@ const PAIRS = [
     id: "fawcett-tovey",
     field: "The sinking of the Bismarck",
     him: {
-      name: "Admiral John Tovey",
-      years: "1885–1971",
+      name: "Admiral Sir John Tovey",
+      years: "1885\u20131971",
       role: "Commander-in-Chief, Home Fleet",
       photo: "https://upload.wikimedia.org/wikipedia/commons/4/43/Tovey-TR_002931.jpg",
       credit:
-        "Tovey led the hunt for the German battleship Bismarck in May 1941 after it sank HMS Hood. When the Bismarck was found and destroyed on 27 May, the victory was his: Churchill announced it in the Commons, and Tovey ended his career as Admiral of the Fleet and a baron. How the Navy knew which way the Bismarck had turned was never explained."
+        "Admiral Sir John Tovey was Commander-in-Chief of the Home Fleet during the hunt for the Bismarck in May 1941. On the morning of 27 May he sighted the ship from his flagship King George V, and together with the battleship Rodney he opened fire shortly before 9 a.m. The Bismarck went down at about 10.40 after torpedoes from the cruiser Dorsetshire. The victory became his: he was promoted Admiral of the Fleet in 1943 and made a baron in 1946. Bletchley's part in the chase stayed secret for decades."
     },
     her: {
       name: "Jane Fawcett",
-      years: "1921–2016",
+      years: "1921\u20132016",
       role: "Decoder, Hut 6",
       photo: "img/jane-fawcett.png",
-      lede: "She decoded the message that revealed where the Bismarck was heading, two days before it was sunk.",
+      lede: "She read the message that confirmed where the Bismarck was heading.",
       story: [
-        "Jane Hughes was eighteen, a former debutante and ballet student, when a friend suggested she apply to Bletchley Park. She was put in Hut 6, where thousands of decoded German army and air force messages passed through the hands of young women who turned the Bombe's output into readable German.",
-        "On 25 May 1941 the Bismarck had shaken off its pursuers and the Royal Navy had lost it. That evening she decoded a Luftwaffe message: a senior German air force officer, anxious about a relative serving on the ship, had asked where it was going. The answer was Brest, on the French Atlantic coast.",
-        "That single message told the Admiralty which way to turn the fleet. Two days later the Bismarck was caught and sunk. She was told what the message had meant, and then told never to speak of it.",
-        "She kept that promise for more than thirty years, and in the meantime became an opera singer and then the secretary of the Victorian Society, where she led the campaign that saved St Pancras station from demolition. Her MBE, in 1976, was for conservation.",
-        "Only in old age did she talk about the Bismarck, and she was matter-of-fact about it: it was a job, and thousands of women did it. None of their names are on the memorials to the ships."
+        "Jane Hughes dreamed of being a ballet dancer until she grew too tall. She then spent months in Switzerland learning German and put up with a London debutante season she disliked. In 1940, at eighteen, she accepted a friend's invitation to Bletchley Park and was placed in Hut 6, where each day's Enigma settings were used to turn intercepted messages into readable German. Her task was to check that the text made sense and to pass anything interesting to Hut 3 next door.",
+        "On 25 May 1941 the Royal Navy had lost track of the Bismarck. Fawcett decoded a Luftwaffe message in which a senior officer, worried about a relative on board, asked about the ship. The reply said it was making for Brest. The Bismarck was sunk two days later, and her obituaries credited her with the message that helped to find it. Historians still disagree about how much it changed events, because the Admiralty already suspected that the ship was heading for France.",
+        "She had signed the Official Secrets Act, told her family only that she worked for the Foreign Office, and did not tell her husband until the 1970s. After the war she became a professional singer, then worked for the Victorian Society, where she fought British Railways to save St Pancras station. She remembered that nobody at Bletchley was told more than they needed to know, so she never saw how her desk fitted into the bigger picture."
       ],
       sources: [
-        { label: "Jane Fawcett, Wikipedia", url: "https://en.wikipedia.org/wiki/Jane_Fawcett" },
-        { label: "Obituary, The Guardian (2016)", url: "https://www.theguardian.com/world/2016/jun/01/jane-fawcett-obituary" }
+        { label: "bletchleypark.org.uk (PDF)", url: "https://bletchleypark.org.uk/wp-content/uploads/record_attachments/2223.pdf" },
+        { label: "irishtimes.com", url: "https://www.irishtimes.com/" },
+        { label: "militaryintelligencemuseum.org", url: "https://www.militaryintelligencemuseum.org/" },
+        { label: "open.edu/openlearn", url: "https://www.open.edu/openlearn/" },
+        { label: "historynet.com", url: "https://www.historynet.com/" },
+        { label: "thegazette.co.uk", url: "https://www.thegazette.co.uk/" }
       ]
     }
   },
