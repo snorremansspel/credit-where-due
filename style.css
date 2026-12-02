@@ -227,6 +227,81 @@ a:hover { text-decoration-color: var(--red-soft); }
 }
 .touch .file.is-revealed .file-tap { display: block; }
 
+/* ---------- References ---------- */
+
+.masthead-hint-secondary { margin-top: 8px; }
+.masthead-hint-secondary::before { content: "#"; }
+
+.references {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--gutter) 48px;
+  border-top: 1px solid var(--frame);
+}
+
+.references-title {
+  font-weight: 400;
+  font-size: clamp(28px, 3.5vw, 44px);
+  line-height: 1.1;
+  margin: 48px 0 12px;
+}
+
+.references-intro {
+  font-family: var(--mono);
+  font-size: 14px;
+  color: var(--ink-soft);
+  max-width: 70ch;
+  margin: 0 0 32px;
+}
+
+.references-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px clamp(16px, 2.5vw, 32px);
+}
+@media (max-width: 860px) { .references-list { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 520px) { .references-list { grid-template-columns: 1fr; } }
+
+.reference-group h3 {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 1.25;
+  margin: 0 0 4px;
+}
+.reference-group h3 a { text-decoration: none; }
+.reference-group h3 a:hover { text-decoration: underline; }
+.reference-group .reference-him {
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--ink-faint);
+  margin: 0 0 10px;
+}
+.reference-group ul,
+.references-photos {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-family: var(--mono);
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+.reference-group li,
+.references-photos li { margin: 0 0 6px; padding-left: 14px; position: relative; }
+.reference-group li::before,
+.references-photos li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: .55em;
+  width: 6px;
+  height: 1px;
+  background: var(--ink-faint);
+}
+.references-photos { columns: 2; column-gap: 32px; max-width: 900px; }
+@media (max-width: 700px) { .references-photos { columns: 1; } }
+.references-photos li { break-inside: avoid; }
+
 /* ---------- Colophon ---------- */
 
 .colophon {

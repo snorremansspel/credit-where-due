@@ -5,6 +5,17 @@
 // photo: a URL or a path like "img/joan-clarke.jpg". Leave it as ""
 // and the site shows a "no photograph on file" frame instead.
 
+// Who made this. Shown in the footer and above the references.
+const PROJECT = {
+  members: ["Group member 1", "Group member 2", "Group member 3"],
+  course: "Group Research Project",
+  year: "2025"
+};
+
+// photoSource (optional, per person): where a photograph in img/ came from,
+// e.g. photoSource: "Imperial War Museums, HU 12345". Shown under Photo credits.
+// Photographs linked from Wikimedia are credited automatically.
+
 const PAIRS = [
   {
     id: "clarke-turing",

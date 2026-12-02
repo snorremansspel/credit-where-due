@@ -180,6 +180,85 @@
 
   PAIRS.forEach((pair, i) => gallery.append(buildFile(pair, i)));
 
+  // ---- References, photo credits and footer ----
+
+  function photoCredit(person) {
+    if (person.photoSource) return person.photoSource;
+    const m = (person.photo || "").match(/upload\.wikimedia\.org\/wikipedia\/(commons|en)\/[0-9a-f]\/[0-9a-f]{2}\/([^?]+)/);
+    if (m) {
+      const host = m[1] === "commons" ? "commons.wikimedia.org" : "en.wikipedia.org";
+      const file = decodeURIComponent(m[2]);
+      return { label: (m[1] === "commons" ? "Wikimedia Commons, " : "Wikipedia, ") + file, url: "https://" + host + "/wiki/File:" + file };
+    }
+    if (person.photo) return "Source not recorded (" + person.photo + ")";
+    return "No photograph";
+  }
+
+  function renderReferences() {
+    const list = document.getElementById("references-list");
+    const photos = document.getElementById("references-photos");
+    const colophon = document.getElementById("colophon-project");
+    if (!list || !photos) return;
+
+    PAIRS.forEach((pair, i) => {
+      const group = document.createElement("section");
+      group.className = "reference-group";
+      const h = document.createElement("h3");
+      const a = document.createElement("a");
+      a.href = "#" + pair.id;
+      a.textContent = pair.her.name;
+      a.addEventListener("click", (e) => { e.preventDefault(); open(i, gallery.children[i]); });
+      h.append(a);
+      const him = document.createElement("p");
+      him.className = "reference-him";
+      him.textContent = "with " + pair.him.name + ". " + pair.field + ".";
+      const ul = document.createElement("ul");
+      (pair.her.sources || []).forEach((src) => {
+        const li = document.createElement("li");
+        const link = document.createElement("a");
+        link.href = src.url;
+        link.textContent = src.label;
+        link.target = "_blank";
+        link.rel = "noopener";
+        li.append(link);
+        ul.append(li);
+      });
+      if (!ul.children.length) {
+        const li = document.createElement("li");
+        li.textContent = "No sources listed yet.";
+        ul.append(li);
+      }
+      group.append(h, him, ul);
+      list.append(group);
+
+      [pair.him, pair.her].forEach((person) => {
+        const li = document.createElement("li");
+        const credit = photoCredit(person);
+        li.append(person.name + ": ");
+        if (typeof credit === "string") {
+          li.append(credit);
+        } else {
+          const link = document.createElement("a");
+          link.href = credit.url;
+          link.textContent = credit.label;
+          link.target = "_blank";
+          link.rel = "noopener";
+          li.append(link);
+        }
+        photos.append(li);
+      });
+    });
+
+    if (colophon && typeof PROJECT !== "undefined") {
+      const names = (PROJECT.members || []).join(", ");
+      colophon.textContent =
+        "Made by " + names + " for " + PROJECT.course + ", " + PROJECT.year +
+        ". Photographs come from Wikimedia Commons, Wikipedia and public archives; see the photo credits above.";
+    }
+  }
+
+  renderReferences();
+
   // Deep link: index.html#clarke-turing opens that story directly.
   const wanted = location.hash.slice(1);
   const start = PAIRS.findIndex((p) => p.id === wanted);

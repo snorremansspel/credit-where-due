@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 
@@ -23,17 +23,29 @@
     <p class="masthead-hint" data-hint>
       Move your cursor over a portrait to see who did the work. Click to read her story.
     </p>
+    <p class="masthead-hint masthead-hint-secondary">
+      <a href="#references">References and photo credits</a>
+    </p>
   </header>
 
   <main>
     <section class="gallery" id="gallery" aria-label="Portraits"></section>
   </main>
 
-  <footer class="colophon">
-    <p>
-      A university project. Photographs come from Wikimedia Commons, Wikipedia and
-      public archives; follow the sources in each story for the detail.
+  <section class="references" id="references" aria-labelledby="references-title">
+    <h2 class="references-title" id="references-title">References</h2>
+    <p class="references-intro">
+      The sources used for each story, in the order the stories appear above.
+      Click a name to open the story.
     </p>
+    <div class="references-list" id="references-list"></div>
+
+    <h2 class="references-title">Photo credits</h2>
+    <ul class="references-photos" id="references-photos"></ul>
+  </section>
+
+  <footer class="colophon">
+    <p id="colophon-project"></p>
   </footer>
 
   <dialog class="story" id="story" aria-labelledby="story-name">
@@ -47,7 +59,7 @@
     </div>
   </dialog>
 
-  <script src="data.js"></script>
-  <script src="app.js"></script>
+  <script src="data.js?v=2"></script>
+  <script src="app.js?v=2"></script>
 </body>
 </html>

@@ -2,9 +2,9 @@
 
 Nine British women whose Second World War work was remembered under a man's name.
 The page shows the men first. Hover over a portrait and the woman who did the work
-appears; click to read her story, with a short note on the man who got the credit.  
+appears; click to read her story, with a short note on the man who got the credit.
 
-Plain HTML, CSS and JavaScript. No build step, no dependencies to install.  
+Plain HTML, CSS and JavaScript. No build step, no dependencies to install.
 
 ## Files
 
@@ -18,7 +18,15 @@ Plain HTML, CSS and JavaScript. No build step, no dependencies to install.
 
 ## Editing the content
 
-Everything you will want to change is in `data.js`. Each entry looks like this:
+Everything you will want to change is in `data.js`.
+
+At the top, `PROJECT` holds the group members, course and year shown in the footer.
+Replace the placeholder names there.
+
+The references section at the bottom of the page is built automatically from the
+`sources` of each story, and the photo credits from each `photo` link. For a photo
+you added yourself in `img/`, add a `photoSource` line next to it, for example
+`photoSource: "Imperial War Museums, HU 12345"`, and it appears under Photo credits. Each entry looks like this:
 
 ```js
 {
@@ -71,7 +79,9 @@ Things to check before you hand it in:
 5. After a minute or two the site is live at
    `https://YOUR-USERNAME.github.io/credit-where-due/`.
 
-Every time you push a change, the site updates itself.
+Every time you push a change, the site updates itself. If an old version keeps
+showing, increase the `?v=2` number in the three `style.css`, `data.js` and `app.js`
+links in `index.html`, so browsers fetch the new files.
 
 ## Testing locally
 
