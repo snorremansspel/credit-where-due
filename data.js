@@ -7,7 +7,7 @@
 
 // Who made this. Shown in the footer and above the references.
 const PROJECT = {
-  members: ["Group member 1", "Group member 2", "Group member 3"],
+  members: ["Mila Schipper", "Carla Reichel Astorga", "Katharina Gostner", "Jennifer Dünhölter "],
   course: "Group Research Project",
   year: "2025"
 };
