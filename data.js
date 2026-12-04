@@ -9,7 +9,7 @@
 const PROJECT = {
   members: ["Mila Schipper", "Carla Reichel Astorga", "Katharina Gostner", "Jennifer Dünhölter "],
   course: "Group Research Project",
-  year: "2025"
+  year: "2026"
 };
 
 // photoSource (optional, per person): where a photograph in img/ came from,
